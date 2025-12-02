@@ -2,9 +2,9 @@ import { Routes, Route } from 'react-router-dom';
 import Login from './pages/auth/Login';
 import SignUp from './pages/auth/SignUp';
 import ProtectedRoute from './components/ProtectedRoute';
-import LandingPage from './components/landing/landingPage';
-import DashboardLayout from './pages/dashboard/DashboardLayout';
-import DashboardHome from './pages/dashboard/DashboardHome';
+import LandingPage from './components/dashboard/landingPage';
+import DashboardLayout from './components/dashboard/DashboardLayout';
+import DashboardHome from './components/dashboard/DashboardHome';
 
 export default function App() {
   return (
