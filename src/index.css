@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+
+/* Professional Light-Mode Color System */
+/* Structured for future dark mode compatibility */
+
+/* === BACKWARD COMPATIBILITY ALIASES === */
+/* These ensure existing components continue to work while new semantic variables are available */
+:root {
+  /* Legacy brand variables (for backward compatibility) */
+  --brand-primary: #1E3A8A;
+  --brand-primaryLight: #3B82F6;
+  --brand-light: #F3F4F6;
+  --brand-dark: #1E3A8A;
+  --brand-white: #ffffff;
+  
+  /* === BASE PALETTE (Your specified colors) === */
+  /* === BASE PALETTE (Your specified colors) === */
+  --color-white: #ffffff;
+  --color-primary: #1E3A8A;
+  --color-accent: #3B82F6;
+  --color-surface: #F3F4F6;
+  
+  /* === BACKGROUND COLORS === */
+  --color-bg-primary: var(--color-white);
+  --color-bg-secondary: var(--color-surface);
+  --color-bg-page: var(--color-white);
+  
+  /* === TEXT COLORS === */
+  /* Primary text: Dark blue for maximum readability */
+  --color-text-primary: var(--color-primary);
+  /* Secondary text: Accent blue for subtle distinction */
+  --color-text-secondary: var(--color-accent);
+  /* Muted text: Lighter version of primary for less important content */
+  --color-text-muted: rgba(30, 58, 138, 0.7);
+  /* Inverse text: White text on dark backgrounds */
+  --color-text-inverse: var(--color-white);
+  
+  /* === SURFACE COLORS === */
+  /* Primary surfaces: White for main content areas */
+  --color-surface-primary: var(--color-white);
+  /* Secondary surfaces: Light gray for cards, containers, modals */
+  --color-surface-secondary: var(--color-surface);
+  /* Elevated surfaces: Subtle shadow effects */
+  --color-surface-elevated: var(--color-white);
+  
+  /* === BORDER COLORS === */
+  /* Subtle borders: Light gray for internal divisions */
+  --color-border-subtle: #E5E7EB;
+  /* Accent borders: Accent blue for focus states */
+  --color-border-accent: var(--color-accent);
+  /* Primary borders: Primary blue for important divisions */
+  --color-border-primary: var(--color-primary);
+  
+  /* === ACCENT COLORS === */
+  /* Primary accent: Bright blue for links, buttons, highlights */
+  --color-accent-primary: var(--color-accent);
+  /* Accent hover: Primary blue for hover states */
+  --color-accent-hover: var(--color-primary);
+  /* Accent pressed: Darker shade for active states */
+  --color-accent-pressed: rgba(59, 130, 246, 0.8);
+  /* Accent background: Very light blue for subtle highlights */
+  --color-accent-bg: rgba(59, 130, 246, 0.1);
+  
+  /* === INTERACTIVE COLORS === */
+  /* Button primary: Primary blue background */
+  --color-button-primary: var(--color-primary);
+  --color-button-primary-hover: var(--color-accent);
+  --color-button-primary-text: var(--color-white);
+  
+  /* Button secondary: Accent blue background */
+  --color-button-secondary: var(--color-accent);
+  --color-button-secondary-hover: var(--color-primary);
+  --color-button-secondary-text: var(--color-white);
+  
+  /* Links: Accent blue with hover effects */
+  --color-link: var(--color-accent);
+  --color-link-hover: var(--color-primary);
+  --color-link-visited: rgba(59, 130, 246, 0.8);
+  
+  /* === FORM COLORS === */
+  /* Input backgrounds: White with subtle borders */
+  --color-input-bg: var(--color-white);
+  --color-input-border: var(--color-border-subtle);
+  --color-input-border-focus: var(--color-accent);
+  --color-input-text: var(--color-text-primary);
+  --color-input-placeholder: rgba(30, 58, 138, 0.5);
+  
+  /* === STATE COLORS === */
+  /* Success: Using accent blue for consistency */
+  --color-success: var(--color-accent);
+  --color-success-bg: var(--color-accent-bg);
+  /* Warning: Primary blue with transparency */
+  --color-warning: var(--color-primary);
+  --color-warning-bg: rgba(30, 58, 138, 0.1);
+  /* Error: Primary blue with higher transparency */
+  --color-error: var(--color-primary);
+  --color-error-bg: rgba(30, 58, 138, 0.05);
+  /* Info: Using accent blue */
+  --color-info: var(--color-accent);
+  --color-info-bg: var(--color-accent-bg);
+  
+  /* === SHADOW EFFECTS === */
+  /* Subtle shadows using the neutral surface color */
+  --shadow-sm: 0 1px 2px 0 rgba(243, 244, 246, 0.5);
+  --shadow-md: 0 4px 6px -1px rgba(243, 244, 246, 0.7), 0 2px 4px -1px rgba(243, 244, 246, 0.6);
+  --shadow-lg: 0 10px 15px -3px rgba(243, 244, 246, 0.8), 0 4px 6px -2px rgba(243, 244, 246, 0.5);
+  
+  /* === FOCUS RINGS === */
+  /* Accent blue focus rings for accessibility */
+  --focus-ring: 0 0 0 3px rgba(59, 130, 246, 0.3);
+  --focus-ring-primary: 0 0 0 3px rgba(30, 58, 138, 0.3);
+}
+
+/* Smooth color transitions for interactive elements */
+* {
+  transition: background-color .15s ease, color .15s ease, border-color .15s ease;
+}
