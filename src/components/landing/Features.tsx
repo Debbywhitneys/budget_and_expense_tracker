@@ -1,46 +1,35 @@
-import { Camera, CreditCard, Globe, Zap, Users, Smartphone, PieChart, Target, Bell, Clock, Shield, FileText } from 'lucide-react';
+import { PieChart, Users, FileText, Bell, DollarSign, Smartphone } from 'lucide-react';
 
-const features = [
-  { icon: Camera, title: 'Smart Receipt Scanning', description: 'Snap a photo or forward receipts to scan@budgetflow.com. AI captures details.' },
-  { icon: CreditCard, title: 'Multi-Account Support', description: 'Connect many banks for automatic reconciliation.' },
-  { icon: Globe, title: 'Global Payments', description: 'Reimburse anywhere, in local currency.' },
-  { icon: Zap, title: 'Automated Reports', description: 'Submit, review, and approve expenses in seconds.' },
-  { icon: Users, title: 'Group Expense Splitting', description: 'Split bills and track settlements.' },
-  { icon: Smartphone, title: 'Mobile & Desktop Apps', description: 'Manage expenses on any device.' },
-  { icon: PieChart, title: 'Advanced Analytics', description: 'Tailored reports and insights.' },
-  { icon: Target, title: 'Financial Goals', description: 'Set and track savings goals.' },
-  { icon: Bell, title: 'Smart Notifications', description: 'Budget alerts & reminders.' },
-  { icon: Clock, title: 'Recurring Transactions', description: 'Automate recurring income & expenses.' },
-  { icon: Shield, title: 'Bank-Level Security', description: 'Smart limits, approvals, and visibility.' },
-  { icon: FileText, title: 'Export & Integrations', description: 'Integrates with QuickBooks, Xero and more.' },
-];
+const FeaturesSection: React.FC = () => {
+  const features = [
+    { icon: <PieChart className="w-6 h-6" />, title: 'Smart Budgeting', description: 'Set budgets, track expenses, and get AI-powered insights to optimize your spending habits.' },
+    { icon: <Users className="w-6 h-6" />, title: 'Group Finance', description: 'Manage shared expenses, split bills, and collaborate with family or roommates seamlessly.' },
+    { icon: <FileText className="w-6 h-6" />, title: 'Detailed Reports', description: 'Get comprehensive financial reports with charts, trends, and actionable insights at your fingertips.' },
+    { icon: <Bell className="w-6 h-6" />, title: 'Smart Alerts', description: 'Never miss a payment with intelligent reminders, budget warnings, and real-time notifications.' },
+    { icon: <DollarSign className="w-6 h-6" />, title: 'Bank Level Security', description: '256-bit encryption, two-factor authentication, and bank-level security to protect your data.' },
+    { icon: <Smartphone className="w-6 h-6" />, title: 'Multi-Platform', description: 'Access your finances from anywhere—web, iOS, Android. Your data syncs automatically across devices.' }
+  ];
 
-export default function Features() {
   return (
-    <section id="features" className="py-20 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto text-center mb-12">
-        <h2 className="text-4xl font-bold mb-4 text-gray-900 dark:text-white">Everything you need</h2>
-        <p className="text-lg text-gray-600 dark:text-gray-300">Powerful features that save time and reduce errors</p>
-      </div>
-
-      <div className="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {features.map((f, i) => {
-          const Icon = f.icon;
-          return (
-            <div key={i} className="p-6 border border-gray-200 dark:border-slate-700 rounded-xl hover:shadow-lg transition">
-              <div className="flex items-start space-x-4">
-                <div className="w-10 h-10 bg-[--brand-light] rounded-lg flex items-center justify-center text-[--brand-primary]">
-                  <Icon className="w-6 h-6" />
-                </div>
-                <div>
-                  <h3 className="font-semibold text-lg text-gray-900 dark:text-white">{f.title}</h3>
-                  <p className="text-sm text-gray-600 dark:text-gray-300">{f.description}</p>
-                </div>
-              </div>
+    <section className="py-24 bg-white" id="features">
+      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <span className="text-blue-600 font-semibold text-xs uppercase tracking-wider">Features</span>
+          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mt-4 mb-5">Everything You Need to Manage Your Money</h2>
+          <p className="text-gray-600 max-w-2xl mx-auto text-lg">Powerful tools designed for everyone. Take control of your financial life.</p>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {features.map((feature, index) => (
+            <div key={index} className="p-8 rounded-2xl bg-gray-50 hover:bg-white border border-gray-100 hover:border-blue-200 hover:shadow-xl transition-all duration-300">
+              <div className="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center text-white mb-5 shadow-lg shadow-blue-200">{feature.icon}</div>
+              <h3 className="text-xl font-bold text-gray-900 mb-3">{feature.title}</h3>
+              <p className="text-gray-600 leading-relaxed text-sm">{feature.description}</p>
             </div>
-          );
-        })}
+          ))}
+        </div>
       </div>
     </section>
   );
-}
+};
+
+export default FeaturesSection;

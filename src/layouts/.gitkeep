@@ -1,0 +1,4 @@
+# This directory will contain layout components
+# - UserDashboardLayout.tsx
+# - GroupAdminDashboardLayout.tsx  
+# - SystemAdminDashboardLayout.tsx

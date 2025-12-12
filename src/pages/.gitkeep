@@ -1,0 +1,26 @@
+# This directory will contain page components organized by user type
+# 
+# pages/
+#   landing/
+#     LandingPage.tsx
+#   auth/
+#     Login.tsx
+#     SignUp.tsx
+#   user/
+#     Home.tsx
+#     Accounts.tsx
+#     Transactions.tsx
+#     Budgets.tsx
+#     Categories.tsx
+#   group-admin/
+#     GroupOverview.tsx
+#     GroupMembers.tsx
+#     GroupBudgets.tsx
+#     GroupTransactions.tsx
+#     GroupActivity.tsx
+#   system-admin/
+#     PlatformOverview.tsx
+#     Users.tsx
+#     Groups.tsx
+#     SystemActivity.tsx
+#     AdminTools.tsx

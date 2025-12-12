@@ -1,0 +1,7 @@
+# This directory will contain reusable components organized by feature area
+#
+# components/
+#   user/          # Components specific to user dashboard
+#   group-admin/   # Components for group administrators  
+#   system-admin/  # Components for system administrators
+#   common/        # Shared components across all areas
